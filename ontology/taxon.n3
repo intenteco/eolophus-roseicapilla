@@ -1,0 +1,30 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/eolophus-roseicapilla> a eco:PsittacineSpecimen ;
+    dct:title "Eolophus roseicapilla (Galah)" ;
+    dwc:scientificName "Eolophus roseicapilla" ;
+    dwc:vernacularName "Galah" ;
+    dwc:order "Psittaciformes" ;
+    dwc:family "Cacatuidae" ;
+    eco:bodyPlan "psittacine" ;
+    eco:bodyLengthM "0.35"^^xsd:decimal ;
+    eco:wingspanM "0.75"^^xsd:decimal ;
+    eco:adultMassKg "0.33"^^xsd:decimal ;
+    eco:groundContact "zygodactyl_toe_y_0" ;
+    eco:nonViolent true ;
+    eco:crestStyle "short" ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eolophus-roseicapilla#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eolophus-roseicapilla#socket_beak> ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/eolophus-roseicapilla#twin-family> .
+
+<https://ecopunk.org/entity/taxa/eolophus-roseicapilla#twin-family> a twin:TwinFamilyManifest ;
+    twin:primaryPhenotype "adult" ;
+    twin:dimorphic false ;
+    twin:sexMorph <https://ecopunk.org/entity/taxa/eolophus-roseicapilla#sex-male> , <https://ecopunk.org/entity/taxa/eolophus-roseicapilla#sex-female> .
+
+<https://ecopunk.org/entity/taxa/eolophus-roseicapilla#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Pink face, crown, and breast, grey back and wings, pale pink crest." .
+<https://ecopunk.org/entity/taxa/eolophus-roseicapilla#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same pink and grey pattern; the iris is often redder." .
